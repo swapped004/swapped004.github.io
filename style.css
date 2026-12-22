@@ -37,8 +37,9 @@ nav a { color: #444; }
   padding: 40px 0 8px;
 }
 .photo {
-  width: 180px;
-  height: auto;
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
   border-radius: 6px;
   flex-shrink: 0;
 }
@@ -72,6 +73,8 @@ footer {
 }
 
 @media (max-width: 600px) {
-  .intro { flex-direction: column; align-items: flex-start; gap: 20px; }
+  .intro { gap: 16px; }
+  .photo { width: 100px; height: 100px; }
+  h1 { font-size: 28px; }
   .row { flex-direction: column; gap: 0; }
 }
